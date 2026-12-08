@@ -9,6 +9,7 @@ Live at **https://mhm-lab.github.io/50-influential-ideas/** and linked from the 
 | Path | What it is |
 |---|---|
 | `index.html` | The course homepage: about, this year's arc, session format (45 · 15 · 45 min), assessment, critical reflection guide, lectures and readings. One self-contained file in the lab's style. |
+| `references.bib` | All course readings as BibTeX, with reading IDs (e.g. L6-C1) in the note field. |
 | `course_outline/Course_Plan.md` | The course outline: session format, the six-part arc of 14 lectures, threads across lectures. |
 
 Slides are shown in the sessions only and are **not** published here.
