@@ -1,4 +1,4 @@
-# Influential Ideas in Neuroscience, Psychology & Machine Learning — Course Plan
+# Landmark Ideas in Neuroscience, Psychology & Machine Learning — Course Plan
 
 The course teaches 14 influential ideas: about **8 from neuroscience, 3 from psychology and 3 from machine learning**. Every lecture follows one idea from its **origin**, through its **impact**, to its **influence** across the three fields, and ends with papers worth questioning. Lectures and readings are updated regularly. Assessment (if a grade is wanted): active participation and an in-depth written critical reflection on one research paper. All sessions are taught by members of the MHM Lab.
 
