@@ -27,18 +27,18 @@ Each slide carries a time cue in its speaker notes (for example “Half 1 · min
 | 3 · The Predicting Brain | 7 | Dopamine and Reward Prediction Error | Neuroscience |
 | 4 · From Many Brains to One | 8 | Big Data and Population Neuroscience | Neuroscience |
 | 4 · From Many Brains to One | 9 | Normative Modelling and Brain Charts | Neuroscience |
-| 5 · Machines That Learn | 10 | Reinforcement Learning | Machine learning |
-| 5 · Machines That Learn | 11 | Large Language Models, Prediction and Psychiatry | Machine learning |
-| 5 · Machines That Learn | 12 | Deep Learning | Machine learning |
+| 5 · Machines That Learn | 10 | Deep Learning | Machine learning |
+| 5 · Machines That Learn | 11 | Reinforcement Learning | Machine learning |
+| 5 · Machines That Learn | 12 | Large Language Models, Scaling and Psychiatry | Machine learning |
 | 6 · What It Is Like | 13 | Theories of Consciousness | Neuroscience |
 | 6 · What It Is Like | 14 | The Science and Practice of Meditation | Psychology |
 
-**The story:** what drives us and why people differ → how the brain is built and how its activity unfolds → what it computes: predictions and reward prediction errors → how many brains we need, and charting each individual → machines that learn from reward, from language, and the deep networks underneath → theories of consciousness → the science and practice of meditation.
+**The story:** what drives us and why people differ → how the brain is built and how its activity unfolds → what it computes: predictions and reward prediction errors → how many brains we need, and charting each individual → machines that learn: deep networks, reinforcement learning, and language models scaled up → theories of consciousness → the science and practice of meditation.
 
 ## Threads across lectures
 
-- **Prediction**: lectures 6, 7, 10, 11, 13. From unconscious inference to next-word prediction.
-- **Learning from error**: lectures 6, 7, 10, 12. Prediction errors teach brains and machines.
+- **Prediction**: lectures 6, 7, 11, 12, 13. From unconscious inference to next-word prediction.
+- **Learning from error**: lectures 6, 7, 10, 11. Prediction errors teach brains and machines.
 - **Individuals, not averages**: lectures 2, 8, 9. From heritability to a chart for every brain.
 - **Structure, dynamics, function**: lectures 3, 4, 5. From asymmetry and wiring to activity over time.
 - **Mind and experience**: lectures 1, 13, 14. What drives us, what it is like, how to train it.
