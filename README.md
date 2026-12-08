@@ -1,4 +1,4 @@
-# The 50 Most Influential Ideas in Neuroscience, Psychology & Machine Learning
+# Influential Ideas in Neuroscience, Psychology & Machine Learning
 
 Course homepage of the Laboratory for Mental Health Mapping (MHM Lab), Friedrich Schiller University Jena.
 Live at **https://mhm-lab.github.io/50-influential-ideas/** and linked from the lab's Teaching page
@@ -8,7 +8,7 @@ Live at **https://mhm-lab.github.io/50-influential-ideas/** and linked from the 
 
 | Path | What it is |
 |---|---|
-| `index.html` | The course homepage: about, this year's arc, session format (45 · 15 · 45 min), assessment, critical reflection guide, lectures and readings. One self-contained file in the lab's style. |
+| `index.html` | The course homepage: about, this year's arc, session format (40 · 10 · 40 min), assessment, critical reflection guide, lectures and readings. One self-contained file in the lab's style. |
 | `references.bib` | All course readings as BibTeX, with reading IDs (e.g. L6-C1) in the note field. |
 | `course_outline/Course_Plan.md` | The course outline: session format, the six-part arc of 14 lectures, threads across lectures. |
 
