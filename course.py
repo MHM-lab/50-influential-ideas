@@ -20,7 +20,7 @@ FACTS = [
     ('Lectures', '14, one idea each'),
     ('Format', '40 min · 10 min break · 40 min'),
     ('Preparation', 'Read the two core papers'),
-    ('Assessment', 'Optional, pass or fail only: participation and one critical reflection'),
+    ('Assessment', 'Only if you need credit points: pass or fail, based on participation and one critical reflection'),
 ]
 
 # About the course: a short paragraph and what students can do by the end.
@@ -51,7 +51,8 @@ FORMAT_STEPS = []
 FORMAT_NOTE = 'Slides are shown in the sessions and are not published online.'
 
 # Assessment: (component, what it involves)
-ASSESSMENT_INTRO = 'You can take the course without being assessed. If you would like to be assessed, it is **pass or fail** only, based on:'
+ASSESSMENT_INTRO = ('Everyone is welcome to attend without being assessed, for example out of interest. If you need the course '
+                    'for your studies and want **credit points**, you are assessed as **pass or fail** (no numerical grade), based on:')
 ASSESSMENT = [
     ('Active participation', 'Contributing to the discussions across the semester'),
     ('Critical reflection', 'An in-depth written reflection on one research paper, guided by the five questions below'),
