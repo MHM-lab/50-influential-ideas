@@ -12,7 +12,7 @@ TITLE = 'Landmark Ideas in Neuroscience, Psychology & Machine Learning'
 SUBTITLE = 'Three fields, fourteen ideas, one question: which ideas changed how we study the mind?'
 LEAD = ('Each lecture takes one idea that shaped how we study the brain and mind, and reads it through the papers '
         'that introduced or tested it.')
-META = 'Summer term · Thursdays, 12:15–13:45 · Friedrich Schiller University Jena · taught by the MHM Lab'
+META = 'Summer term · Thursdays, 12:15–13:45 · Friedrich Schiller University Jena · taught by Thomas Wolfers'
 HERO_FIGURE = False
 
 # Key facts shown as four boxes under the title: (label, value)
@@ -82,6 +82,13 @@ EXTRA = {
 READINGS_INTRO = ('Each lecture covers one idea through two **core** papers, to read before the session. '
                   '**Optional** papers go deeper and suit the critical reflection.')
 READING_ID_USE = 'Use them to refer to papers in class and in your reflection.'
+
+# Speaker: (first name, last name, role in the lab, photo file in photos/, short bio or '' for none)
+SPEAKERS = {
+    'Thomas': ('Thomas', 'Wolfers', 'Principal Investigator', 'thomas.jpg', ''),
+}
+SPEAKERS_INTRO = ('All lectures are given by Thomas Wolfers, head of the [Laboratory for Mental Health Mapping]'
+                  '(https://mhm-lab.github.io/people/), Friedrich Schiller University Jena.')
 
 # Fields. TAGS colours each lecture by its field.
 TAG_LABEL = 'Field'
