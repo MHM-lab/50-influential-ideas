@@ -61,8 +61,19 @@ ASSESSMENT = [
 ]
 ASSESSMENT_NOTE = 'Length, deadline and submission details are announced in the first session.'
 
-# Optional extra section, here the guide to the critical reflection. Set to None to leave it out.
-EXTRA = {
+# Extra sections (shown after Assessment, in this order): how to prepare, and the guide to the critical reflection.
+PREPARE = {
+    'id': 'prepare',
+    'title': 'How to prepare',
+    'pill': 'Prepare',
+    'text': 'Three things help you get the most out of the lectures:',
+    'items': [
+        '**Before each lecture:** read the two core papers. They are listed below with a one-line summary.',
+        '**For the reflection:** choose your paper early. The optional readings are a good place to look.',
+        '**Bring questions:** the second half of each lecture ends with a discussion.',
+    ],
+}
+REFLECTION = {
     'id': 'reflection',
     'title': 'Critical reflection',
     'pill': 'Reflection',
@@ -78,6 +89,7 @@ EXTRA = {
     'after': ('A strong reflection argues rather than summarises: it connects the paper to at least one other idea '
               'from the course, uses later work (replications, revisions), and ends with your own verdict.'),
 }
+EXTRAS = [PREPARE, REFLECTION]
 
 READINGS_INTRO = ('Each lecture covers one idea through two **core** papers, to read before the session. '
                   '**Optional** papers go deeper and suit the critical reflection.')
