@@ -24,10 +24,9 @@ FACTS = [
 ]
 
 # About the course: a short paragraph and what students can do by the end.
-ABOUT = ('The course follows fourteen influential ideas: about **eight from neuroscience, three from psychology and '
-         'three from machine learning**. Each lecture traces one idea from its **origin**, through its **impact**, to '
-         'its **influence** across the three fields, and ends with papers worth questioning. '
-         'Lectures and readings are updated regularly.')
+ABOUT = ('About **eight ideas come from neuroscience, three from psychology and three from machine learning**. '
+         'Each lecture traces one idea from its **origin**, through its **impact**, to its **influence** across the '
+         'three fields, and ends with papers worth questioning. Lectures and readings are updated regularly.')
 OUTCOMES = [
     'trace an influential idea from its origin to its influence across neuroscience, psychology and machine learning',
     'read a landmark paper critically: its claim, its evidence, its method and the alternatives',
@@ -45,19 +44,17 @@ THREADS = [
 ]
 
 # Session format. FORMAT_TEXT is shown above the time bar; each block is (minutes, label).
-FORMAT_TITLE = 'How every lecture works'
-FORMAT_TEXT = ('Every lecture runs **2 × 40 minutes with a 10-minute break** and follows one idea from its origin, '
-               'through its impact, to its influence across fields.')
+FORMAT_TITLE = 'How the lectures work'
+FORMAT_TEXT = 'Every lecture runs **2 × 40 minutes with a 10-minute break**:'
 BLOCKS = [(40, 'First half'), (10, 'Break'), (40, 'Second half')]
 FORMAT_STEPS = []
-FORMAT_NOTE = ('Slides are shown in the sessions and are not published online. '
-               'Come prepared by reading the two core papers for each lecture.')
+FORMAT_NOTE = 'Slides are shown in the sessions and are not published online.'
 
 # Assessment: (component, what it involves)
 ASSESSMENT_INTRO = 'The course can be taken with or without a grade. The grade is **pass or fail**, based on:'
 ASSESSMENT = [
     ('Active participation', 'Contributing to the discussions across the semester'),
-    ('Critical reflection', 'An in-depth written reflection on one research paper (see the guide below)'),
+    ('Critical reflection', 'An in-depth written reflection on one research paper, guided by the five questions below'),
 ]
 ASSESSMENT_NOTE = 'Length, deadline and submission details are announced in the first session.'
 
@@ -66,9 +63,9 @@ PREPARE = {
     'id': 'prepare',
     'title': 'How to prepare',
     'pill': 'Prepare',
-    'text': 'Three things help you get the most out of the lectures:',
+    'in': 'format',
+    'text': 'Besides the two core papers for each lecture:',
     'items': [
-        '**Before each lecture:** read the two core papers. They are listed below with a one-line summary.',
         '**For the reflection:** choose your paper early. The optional readings are a good place to look.',
         '**Bring questions:** the second half of each lecture ends with a discussion.',
     ],
@@ -77,6 +74,7 @@ REFLECTION = {
     'id': 'reflection',
     'title': 'Critical reflection',
     'pill': 'Reflection',
+    'in': 'assessment',
     'text': 'Choose one paper from any core or optional list, ideally one you find debatable, and evaluate it with five questions:',
     'table_head': ('Question', 'Ask'),
     'table': [
